@@ -1,0 +1,12 @@
+{
+  "geode": "6.1.0",
+  "gd": { "android": "2.2091" },
+  "id": "player.white_wave",
+  "name": "Geometry - wave - pulse",
+  "version": "v1.0.0",
+  "developer": "player",
+  "description": "White wave trail, one big size, no pulse.",
+  "settings": {
+    "trail-size": { "type": "float", "name": "Trail Size", "default": 2.5, "min": 0.5, "max": 6.0 }
+  }
+}
